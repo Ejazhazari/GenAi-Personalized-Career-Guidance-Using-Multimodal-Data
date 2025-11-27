@@ -110,7 +110,7 @@ Example Output:
 Download: https://ollama.com/download
 Run test model: ollama run mistral
 ### 2️⃣ Clone the Repository
-https://github.com/Skmalik768/GenAi-Personalized-Career-Guidance-Using-Multimodal-Data.git
+https://github.com/Ejazhazari/GenAi-Personalized-Career-Guidance-Using-Multimodal-Data.git
 ### 3️⃣ Create Virtual Environment
 python -m venv .venv
 # Windows
@@ -133,7 +133,6 @@ Mobile application version with on-device inference
 
 📜 Academic Citation (APA Format)
 powershell
-Copy code
 Hussain Hazari, E., Ali, S. M. Y., & Khera, P. (2025).
 GenAI Personalized Career Guidance Using Multimodal Data.
 Apex Institute of Technology, Chandigarh University, Mohali, India.
